@@ -1,0 +1,4 @@
+*.sql
+!examples/*.sql
+*.env
+!examples/*.env
